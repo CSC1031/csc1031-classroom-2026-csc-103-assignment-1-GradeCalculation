@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1780889612 source:c:\users\dell\desktop\akshay\csc1031-classroom-2026-csc-103-assignment-1-gradecalculation\student grade analyzer\main.c
+	<stdio.h>
+	<stdlib.h>
+
